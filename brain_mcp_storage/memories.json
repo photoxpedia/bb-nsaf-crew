@@ -1,0 +1,354 @@
+[
+  {
+    "id": "c4c135dd-7ec4-4655-824c-8ab4b5f47e60",
+    "content": "New BB-NSAF-Crew session started at 2025-11-24T18:57:34.037233",
+    "memory_type": "episodic",
+    "metadata": {
+      "session_start": "2025-11-24T18:57:34.037233",
+      "config": {
+        "mcp": {
+          "bolor_brain_path": "../Bolor-Brain-MCP",
+          "nsaf_path": "../nsaf-mcp-server",
+          "storage_path": "./memory_storage"
+        },
+        "crew": {
+          "max_agents": 4,
+          "max_iterations": 10,
+          "timeout": 300,
+          "verbose": true,
+          "memory_enabled": true
+        },
+        "playwright": {
+          "browser": "chromium",
+          "headless": false,
+          "timeout": 30000,
+          "slow_mo": 100,
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "nsaf": {
+          "population_size": 10,
+          "generations": 5,
+          "mutation_rate": 0.2,
+          "crossover_rate": 0.7,
+          "architecture_complexity": "medium",
+          "evolution_enabled": true
+        },
+        "memory": {
+          "working_memory_size": 10,
+          "episodic_retention_days": 30,
+          "semantic_consolidation_threshold": 5,
+          "procedural_success_threshold": 0.8,
+          "emotional_decay_rate": 0.1,
+          "embedding_model": "all-MiniLM-L6-v2"
+        },
+        "debug": false,
+        "log_level": "INFO"
+      }
+    },
+    "timestamp": 1764010655.5327349,
+    "strength": 1.0,
+    "connections": [
+      "d4f4565a-9afd-46e6-87a5-f9d21ad015d9"
+    ]
+  },
+  {
+    "id": "ee9cbac6-647f-40c6-8d3a-f816f91b0a9b",
+    "content": "Context: test",
+    "memory_type": "working",
+    "metadata": {
+      "context_type": "test",
+      "context_data": {
+        "task": "test brain integration",
+        "timestamp": "2025-11-24",
+        "success": true
+      },
+      "timestamp": "2025-11-24T18:57:35.533387"
+    },
+    "timestamp": 1764010655.944741,
+    "strength": 1.0,
+    "connections": []
+  },
+  {
+    "id": "0055f0e6-a541-4bfa-b112-b2abdd1512b1",
+    "content": "Task: Test task execution for brain integration | Success: False | Duration: 1.50s",
+    "memory_type": "episodic",
+    "metadata": {
+      "task_type": "execution",
+      "task_description": "Test task execution for brain integration",
+      "success": false,
+      "duration": 1.5,
+      "strategy": {},
+      "execution_results": []
+    },
+    "timestamp": 1764010655.966013,
+    "strength": 1.0,
+    "connections": []
+  },
+  {
+    "id": "d4f4565a-9afd-46e6-87a5-f9d21ad015d9",
+    "content": "BB-NSAF-Crew session ended at 2025-11-24T18:57:35.966403",
+    "memory_type": "episodic",
+    "metadata": {
+      "session_end": "2025-11-24T18:57:35.966403",
+      "memory_stats": {
+        "working": {
+          "stored": 1,
+          "retrieved": 0
+        },
+        "episodic": {
+          "stored": 1,
+          "retrieved": 0
+        },
+        "semantic": {
+          "stored": 0,
+          "retrieved": 0
+        },
+        "procedural": {
+          "stored": 0,
+          "retrieved": 0
+        },
+        "emotional": {
+          "stored": 0,
+          "retrieved": 0
+        }
+      },
+      "total_session_memories": 1
+    },
+    "timestamp": 1764010655.990211,
+    "strength": 1.0,
+    "connections": [
+      "c4c135dd-7ec4-4655-824c-8ab4b5f47e60"
+    ]
+  },
+  {
+    "id": "fc58948c-917c-480d-9053-10485d663423",
+    "content": "New BB-NSAF-Crew session started at 2025-11-24T18:59:48.020697",
+    "memory_type": "episodic",
+    "metadata": {
+      "session_start": "2025-11-24T18:59:48.020697",
+      "config": {
+        "mcp": {
+          "bolor_brain_path": "../Bolor-Brain-MCP",
+          "nsaf_path": "../nsaf-mcp-server",
+          "storage_path": "./memory_storage"
+        },
+        "crew": {
+          "max_agents": 4,
+          "max_iterations": 10,
+          "timeout": 300,
+          "verbose": true,
+          "memory_enabled": true
+        },
+        "playwright": {
+          "browser": "chromium",
+          "headless": true,
+          "timeout": 15000,
+          "slow_mo": 100,
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "nsaf": {
+          "population_size": 3,
+          "generations": 2,
+          "mutation_rate": 0.2,
+          "crossover_rate": 0.7,
+          "architecture_complexity": "medium",
+          "evolution_enabled": true
+        },
+        "memory": {
+          "working_memory_size": 10,
+          "episodic_retention_days": 30,
+          "semantic_consolidation_threshold": 5,
+          "procedural_success_threshold": 0.8,
+          "emotional_decay_rate": 0.1,
+          "embedding_model": "all-MiniLM-L6-v2"
+        },
+        "debug": false,
+        "log_level": "INFO"
+      }
+    },
+    "timestamp": 1764010788.11169,
+    "strength": 1.0,
+    "connections": [
+      "7ed032f6-0396-462b-8a26-86b96c9d92d0"
+    ]
+  },
+  {
+    "id": "feb35610-4a09-409a-b4f9-78d7cbf82582",
+    "content": "Context: browser_init",
+    "memory_type": "working",
+    "metadata": {
+      "context_type": "browser_init",
+      "context_data": {
+        "browser": "chromium",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "headless": true
+      },
+      "timestamp": "2025-11-24T18:59:48.374540"
+    },
+    "timestamp": 1764010788.8223512,
+    "strength": 1.0,
+    "connections": []
+  },
+  {
+    "id": "9fafc4ca-5c95-4047-a138-83a29ef55901",
+    "content": "Task: Navigate to data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p> | Success: False | Duration: 0.00s",
+    "memory_type": "episodic",
+    "metadata": {
+      "task_type": "execution",
+      "task_description": "Navigate to data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+      "success": false,
+      "duration": 0.0,
+      "strategy": {},
+      "execution_results": []
+    },
+    "timestamp": 1764010789.427464,
+    "strength": 1.0,
+    "connections": [
+      "30422630-f899-4ce5-9196-158f771b1932"
+    ]
+  },
+  {
+    "id": "30422630-f899-4ce5-9196-158f771b1932",
+    "content": "Knowledge: page_structure_data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+    "memory_type": "semantic",
+    "metadata": {
+      "concept": "page_structure_data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+      "knowledge_data": {
+        "url": "data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+        "title": "",
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "elements": {
+          "links": 0,
+          "buttons": 0,
+          "inputs": 0,
+          "forms": 0,
+          "images": 0
+        },
+        "accessibility": {
+          "landmarks": 0,
+          "headings": 1,
+          "aria_labels": 0
+        }
+      },
+      "confidence": 0.7,
+      "domain": "general"
+    },
+    "timestamp": 1764010789.449158,
+    "strength": 1.0,
+    "connections": [
+      "9fafc4ca-5c95-4047-a138-83a29ef55901"
+    ]
+  },
+  {
+    "id": "5dd0c19e-f5cb-4a0c-8c50-4f4301f0453b",
+    "content": "Context: navigation_test",
+    "memory_type": "working",
+    "metadata": {
+      "context_type": "navigation_test",
+      "context_data": {
+        "url": "data:text/html,<h1>BB-NSAF-Crew Test</h1>",
+        "result": {
+          "action": "navigate",
+          "url": "data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+          "timestamp": "2025-11-24T18:59:48.823248",
+          "success": true,
+          "duration": 0.626474,
+          "page_info": {
+            "url": "data:text/html,<h1>BB-NSAF-Crew Test</h1><p>Complete system test with real brain</p>",
+            "title": "",
+            "viewport": {
+              "width": 1920,
+              "height": 1080
+            },
+            "elements": {
+              "links": 0,
+              "buttons": 0,
+              "inputs": 0,
+              "forms": 0,
+              "images": 0
+            },
+            "accessibility": {
+              "landmarks": 0,
+              "headings": 1,
+              "aria_labels": 0
+            }
+          },
+          "error": null
+        },
+        "test_type": "complete_system_test"
+      },
+      "timestamp": "2025-11-24T18:59:49.449747"
+    },
+    "timestamp": 1764010789.867742,
+    "strength": 1.0,
+    "connections": []
+  },
+  {
+    "id": "fe8ff82b-75b8-4902-a6cf-f02a0b1dd4c5",
+    "content": "Skill: find_element__find_by_text | Performance: 1.000",
+    "memory_type": "procedural",
+    "metadata": {
+      "skill_name": "find_element__find_by_text",
+      "performance_score": 1.0,
+      "skill_data": {
+        "selector": "h1",
+        "context": {},
+        "element_info": {
+          "error": "Locator.evaluate: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"h1\").first\n"
+        }
+      },
+      "learning_timestamp": "2025-11-24T19:00:05.295002"
+    },
+    "timestamp": 1764010805.332393,
+    "strength": 1.0,
+    "connections": []
+  },
+  {
+    "id": "7ed032f6-0396-462b-8a26-86b96c9d92d0",
+    "content": "BB-NSAF-Crew session ended at 2025-11-24T19:00:20.355067",
+    "memory_type": "episodic",
+    "metadata": {
+      "session_end": "2025-11-24T19:00:20.355067",
+      "memory_stats": {
+        "working": {
+          "stored": 2,
+          "retrieved": 0
+        },
+        "episodic": {
+          "stored": 1,
+          "retrieved": 3
+        },
+        "semantic": {
+          "stored": 1,
+          "retrieved": 0
+        },
+        "procedural": {
+          "stored": 1,
+          "retrieved": 0
+        },
+        "emotional": {
+          "stored": 0,
+          "retrieved": 0
+        }
+      },
+      "total_session_memories": 1
+    },
+    "timestamp": 1764010820.39225,
+    "strength": 1.0,
+    "connections": [
+      "fc58948c-917c-480d-9053-10485d663423"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "timestamp": "2025-11-24T17:09:57.923223",
+  "summary": {
+    "total_tests": 10,
+    "passed": 2,
+    "failed": 8,
+    "success_rate": 0.2,
+    "total_duration": 34.832563161849976
+  },
+  "results": [
+    {
+      "test": "Configuration Loading",
+      "success": true,
+      "details": "All config sections loaded",
+      "duration": 5.984306335449219e-05,
+      "timestamp": "2025-11-24T17:09:23.090343"
+    },
+    {
+      "test": "Dependency Verification",
+      "success": true,
+      "details": "All dependencies found",
+      "duration": 4.8895392417907715,
+      "timestamp": "2025-11-24T17:09:27.980068"
+    },
+    {
+      "test": "Bolor-Brain MCP Connection",
+      "success": false,
+      "details": "Error: Memory storage failed",
+      "duration": 7.042026996612549,
+      "timestamp": "2025-11-24T17:09:35.022167"
+    },
+    {
+      "test": "Playwright Engine",
+      "success": false,
+      "details": "Error: Navigation failed: Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://httpbin.org/html\", waiting until \"load\"\n",
+      "duration": 22.897171020507812,
+      "timestamp": "2025-11-24T17:09:57.919402"
+    },
+    {
+      "test": "CrewAI Agents",
+      "success": false,
+      "details": "Error: No steps in strategy",
+      "duration": 0.00011205673217773438,
+      "timestamp": "2025-11-24T17:09:57.919527"
+    },
+    {
+      "test": "NSAF Integration",
+      "success": false,
+      "details": "Error: Missing insights structure",
+      "duration": 9.703636169433594e-05,
+      "timestamp": "2025-11-24T17:09:57.919631"
+    },
+    {
+      "test": "Full System Integration",
+      "success": false,
+      "details": "Error: 'BBNSAFCrew' object has no attribute 'session_id'",
+      "duration": 0.003556966781616211,
+      "timestamp": "2025-11-24T17:09:57.923197"
+    },
+    {
+      "test": "Simple Task Execution",
+      "success": false,
+      "details": "System not initialized",
+      "duration": 0,
+      "timestamp": "2025-11-24T17:09:57.923208"
+    },
+    {
+      "test": "Memory and Learning",
+      "success": false,
+      "details": "Memory manager not available",
+      "duration": 0,
+      "timestamp": "2025-11-24T17:09:57.923213"
+    },
+    {
+      "test": "Performance Monitoring",
+      "success": false,
+      "details": "System not available",
+      "duration": 0,
+      "timestamp": "2025-11-24T17:09:57.923217"
+    }
+  ]
+}

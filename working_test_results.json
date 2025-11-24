@@ -1,0 +1,54 @@
+{
+  "timestamp": "2025-11-24T17:13:06.327498",
+  "summary": {
+    "total_tests": 6,
+    "passed": 3,
+    "failed": 3,
+    "success_rate": 0.5,
+    "total_duration": 73.08671927452087
+  },
+  "results": [
+    {
+      "test": "Configuration Loading",
+      "success": true,
+      "details": "Config loaded and adjusted for testing",
+      "duration": 6.818771362304688e-05,
+      "timestamp": "2025-11-24T17:11:53.240428"
+    },
+    {
+      "test": "Playwright Basic",
+      "success": false,
+      "details": "Error: Text extraction failed",
+      "duration": 37.84039378166199,
+      "timestamp": "2025-11-24T17:12:31.081132"
+    },
+    {
+      "test": "Simple Agents",
+      "success": true,
+      "details": "All 4 agents created with required attributes",
+      "duration": 6.079673767089844e-05,
+      "timestamp": "2025-11-24T17:12:31.081207"
+    },
+    {
+      "test": "NSAF Basic",
+      "success": false,
+      "details": "Error: Missing total_cycles in insights",
+      "duration": 0.00010013580322265625,
+      "timestamp": "2025-11-24T17:12:31.081315"
+    },
+    {
+      "test": "Simple Integration",
+      "success": true,
+      "details": "All components created and basic integration working",
+      "duration": 7.5811803340911865,
+      "timestamp": "2025-11-24T17:12:38.662521"
+    },
+    {
+      "test": "Full Workflow",
+      "success": false,
+      "details": "Error: Title extraction failed",
+      "duration": 27.664916038513184,
+      "timestamp": "2025-11-24T17:13:06.327483"
+    }
+  ]
+}
